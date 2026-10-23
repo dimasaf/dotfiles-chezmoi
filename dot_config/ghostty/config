@@ -1,0 +1,23 @@
+theme = "Catppuccin Macchiato"
+font-size = 10
+
+cursor-style = block
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+quick-terminal-position = center
+quick-terminal-animation-duration = 0
+
+auto-update-channel = stable
+mouse-hide-while-typing = true
+mouse-scroll-multiplier = 2
+macos-titlebar-style = hidden
+
+window-height = 55
+window-width = 200
+window-position-x = 110
+window-position-y = 60
+window-padding-x = 12
+window-padding-y = 14
+window-padding-balance = true
+
