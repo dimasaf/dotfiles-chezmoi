@@ -61,6 +61,9 @@ that file unless you have to.
 
 ## Java
 
+Full day-to-day usage (completion + imports, diagnostics, hover/navigation, tests,
+debugging, jdtls progress noise, troubleshooting) is in **[docs/java.md](docs/java.md)**.
+
 Driven by `lazyvim.plugins.extras.lang.java`; nothing extra is configured by hand.
 On first launch it auto-installs (Mason, needs network, ~250 MB):
 

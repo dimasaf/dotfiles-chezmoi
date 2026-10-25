@@ -1,4 +1,5 @@
 theme = "Everforest Dark Hard"
+font-family = "JetBrainsMono Nerd Font Mono"
 font-size = 10
 
 cursor-style = block

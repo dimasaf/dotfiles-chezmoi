@@ -24,7 +24,12 @@ return {
             local head = vim.b.gitsigns_head
             local name = (head ~= nil and head ~= "") and head or vim.fn.fnamemodify(vim.fn.getcwd(), ":t")
             return {
-              { text = " " .. vim.fn.nr2char(0xE0A0) .. " " .. name .. " ", fg = "#1e2326", bg = "#a7c080", gui = "bold" },
+              {
+                text = " " .. vim.fn.nr2char(0xE0A0) .. " " .. name .. " ",
+                fg = "#1e2326",
+                bg = "#a7c080",
+                gui = "bold",
+              },
             }
           end,
         },
